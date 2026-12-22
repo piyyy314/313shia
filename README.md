@@ -1,10 +1,9 @@
-<div align="center">
 
 # ⌁ 313SHIA // SATEXPERT TACTICAL INTELLIGENCE
 
 **SATCOM WORKFLOWS · AI-ASSISTED ANALYSIS · SECURITY RESEARCH**
 
-[![Node.js 22+](https://img.shields.io/badge/Node.js-22%2B-339933.svg?style=for-the-badge&logo=nodedotjs)](https://nodejs.org/)
+[![Node.js 22+](https://img.shields.io/badge/Node.js-22.12%2B-339933.svg?style=for-the-badge&logo=nodedotjs)](https://nodejs.org/)
 [![React 19](https://img.shields.io/badge/React-19-61dafb.svg?style=for-the-badge&logo=react)](https://react.dev/)
 [![Vite 8](https://img.shields.io/badge/Vite-8-646cff.svg?style=for-the-badge&logo=vite)](https://vite.dev/)
 [![TypeScript 5.7](https://img.shields.io/badge/TypeScript-5.7-3178c6.svg?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
@@ -13,7 +12,6 @@
 
 **Repository controls:** no root LICENSE file or standard CI workflow is present. The API key remains server-side; the current API route still requires authentication, rate limiting, and request-size hardening before public deployment.
 
-</div>
 
 ## Clone the repository
 
@@ -24,7 +22,7 @@ cd 313shia
 
 ## Requirements
 
-- Node.js 22 or later
+- Node.js 22.12 or later
 - npm
 - A Google AI Studio / Gemini API key for AI-backed actions
 
