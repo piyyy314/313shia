@@ -1,8 +1,19 @@
-# SatExpert Tactical SatCom Intelligence (TSI) v6
+<div align="center">
 
-An AI Studio–integrated SatCom research and operations interface using a server-side Google Gemini API connection for troubleshooting guidance, report synthesis, and technical analysis.
+# ⌁ 313SHIA // SATEXPERT TACTICAL INTELLIGENCE
 
-**AI Studio project:** https://ai.studio/apps/ce04c73f-5124-4574-becc-0956dce1ac78
+**SATCOM WORKFLOWS · AI-ASSISTED ANALYSIS · SECURITY RESEARCH**
+
+[![Node.js 22+](https://img.shields.io/badge/Node.js-22%2B-339933.svg?style=for-the-badge&logo=nodedotjs)](https://nodejs.org/)
+[![React 19](https://img.shields.io/badge/React-19-61dafb.svg?style=for-the-badge&logo=react)](https://react.dev/)
+[![Vite 8](https://img.shields.io/badge/Vite-8-646cff.svg?style=for-the-badge&logo=vite)](https://vite.dev/)
+[![TypeScript 5.7](https://img.shields.io/badge/TypeScript-5.7-3178c6.svg?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
+
+*A full-stack AI Studio workspace with a React/Vite client and server-side Gemini integration for SATCOM troubleshooting guidance and report synthesis.*
+
+**Repository controls:** no root LICENSE file or standard CI workflow is present. The API key remains server-side; the current API route still requires authentication, rate limiting, and request-size hardening before public deployment.
+
+</div>
 
 ## Clone the repository
 
