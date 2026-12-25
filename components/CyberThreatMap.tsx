@@ -22,11 +22,6 @@ export const CyberThreatMap: React.FC = () => {
   const threatsRef = useRef<Threat[]>([]);
   const [threats, setThreats] = useState<Threat[]>([]);
 
-  // Ref to hold threat state within high-frequency requestAnimationFrame loop
-  // Prevents 60 FPS React re-renders and animation teardown/re-registration
-  const threatsRef = useRef(threats);
-  threatsRef.current = threats;
-
   useEffect(() => {
     const canvas = canvasRef.current;
     if (!canvas) return;
