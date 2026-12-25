@@ -39,13 +39,6 @@ export const QuantumDefense: React.FC<Props> = ({ isStealthMode, addMissionLog }
     const aetherSaturationRef = useRef(aetherSaturation);
     aetherSaturationRef.current = aetherSaturation;
     
-    // Performance optimization: backing state in ref to avoid tearing down
-    // and re-registering animation frame loops & re-allocating particle arrays on state updates
-    const aetherSaturationRef = useRef(aetherSaturation);
-    useEffect(() => {
-        aetherSaturationRef.current = aetherSaturation;
-    }, [aetherSaturation]);
-
     const effectiveQkdStatus = isStealthMode ? 'AETHER_RESONANCE' : qkdStatus;
     const isCritical = effectiveQkdStatus === 'EAVESDROP_DETECTED';
 
